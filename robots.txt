@@ -1,4 +1,4 @@
 User-agent: *
 Disallow:
 
-Sitemap: https://github.com/tshen25/personal-site/al-folio/sitemap.xml
+Sitemap: https://tshen25.github.io/personal-site/sitemap.xml
