@@ -2,7 +2,7 @@
 layout: course
 title: Scope and Methods for Political Science Research
 description: An introduction to empirical research in political science.
-instructor: Prof. Sarah Croco, Prof. Jóhanna Birnir
+instructor: Prof. Jóhanna Birnir
 year: 2022
 term: Fall
 course_id: GVPT201

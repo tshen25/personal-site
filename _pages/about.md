@@ -5,8 +5,8 @@ permalink: /
 nav: false
 nav_order: 1
 subtitle: >
-  Business Process Analyst, Maryland Department of Budget & Management
-  Scholar, Noble Reach Foundation
+  **Business Process Analyst**, Maryland Department of Budget & Management\
+  **Scholar**, [Noble Reach Foundation](https://noblereach.org/)
 
 profile:
   align: right

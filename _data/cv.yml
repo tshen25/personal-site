@@ -1,7 +1,8 @@
 cv:
   name: Tony Shen
-  label: Data Professional
-  email: tonyshen311@gmail.com
+  url: https://github.com/tshen25
+#  label: Data Professional
+#  email: tonyshen311@gmail.com
   location: Washington, DC
 #  image: ""
 #  summary:
@@ -55,9 +56,14 @@ cv:
         start_date: 2026.08
         end_date: Present
 #        summary: Teaching at Palmer Physical Laboratory (now 302 Frist Campus Center). While not a professor at Princeton, I associated with the physics professors and continued to give lectures on campus.
-#        highlights:
-#          - Relativity
-#          - Description 2.
+        highlights:
+          - People Analytics
+          - Software Development
+          - Vendor Management
+          - Google Cloud Platform (Cloud Run)
+          - Database Management (Sql Server)
+          - Fiscal Analysis
+          - Legislative Affairs
 
       - company: Noble Reach Foundation
         position: Scholar
@@ -65,30 +71,49 @@ cv:
         start_date: 2026.08
         end_date: Present
 #        summary: Teaching at Palmer Physical Laboratory (now 302 Frist Campus Center). While not a professor at Princeton, I associated with the physics professors and continued to give lectures on campus.
-#        highlights:
-#          - Relativity
-#          - Description 2.
+        highlights:
+          - Human-Centered Design
+          - Project Management/Change Manamgement
+          - Civic Tech
+          - Business Analytics
 
       - company: AAPI Data
         position: Bolder Futures Fellow
         location: Los Angeles, CA
-        start_date: 1933
-        end_date: 1933
+        start_date: 2025.09
+        end_date: 2025.12
         highlights:
-          - Description 1.
-          - Description 2.
+          - Mixed Methods Research
+          - Qualitative Interview
+          - Research Design
+          - Natural Experiments
 
       - company: US Department of Housing & Urban Development
         position: Data Analyst
         location: Washington, DC
         start_date: 2023.09
         end_date: 2025.09
+        highlights:
+          - Software Development
+          - Dashboarding/Reporting
+          - Large Federal Datasets
+          - Data Pipelines
+          - Geospatial Analysis
+          - Compliance & Enforcement
+          - Fair Housing
+          - Housing Research
 
       - company: The Civics Center
         position: Research and Technology Assistant
         location: Los Angeles, CA
         start_date: 2023.06
         end_date: 2024.09
+        highlights:
+          - Web Scraping/Data Collection
+          - Geojson
+          - Shiny Dashboard
+          - A/B Testing
+          - Google BigQuery
 
       - company: The White House
         position: Intern, Office of the Vice President
@@ -160,7 +185,7 @@ cv:
 
     Skills:
       - name: Physics
-        level: Master
+#        level: Master
         icon: fa-solid fa-hashtag
         keywords: "Quantum Mechanics, Quantum Computing, Quantum Information, Quantum Cryptography, Quantum Communication, Quantum Teleportation"
 
@@ -172,7 +197,7 @@ cv:
         summary: "Fluent"
 
     Interests:
-      - name: Physics
+      - name:
         icon: fa-solid fa-tag
         keywords: "Quantum Mechanics, Quantum Computing, Quantum Information, Quantum Cryptography, Quantum Communication, Quantum Teleportation"
 
