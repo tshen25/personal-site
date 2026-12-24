@@ -1,9 +1,9 @@
 cv:
   name: Tony Shen
-  url: https://github.com/tshen25
+  github: https://github.com/tshen25
 #  label: Data Professional
-#  email: tonyshen311@gmail.com
-  location: Washington, DC
+  email: tonyshen311@gmail.com
+#  location: Washington, DC
 #  image: ""
 #  summary:
 
@@ -73,7 +73,7 @@ cv:
 #        summary: Teaching at Palmer Physical Laboratory (now 302 Frist Campus Center). While not a professor at Princeton, I associated with the physics professors and continued to give lectures on campus.
         highlights:
           - Human-Centered Design
-          - Project Management/Change Manamgement
+          - Project Management/Change Management
           - Civic Tech
           - Business Analytics
 
@@ -184,10 +184,18 @@ cv:
 #        summary: The publication of the theory of general relativity made him internationally famous. He was professor of physics at the universities of Zurich (1909–1911) and Prague (1911–1912), before he returned to ETH Zurich (1912–1914).
 
     Skills:
-      - name: Physics
+      - name: Programming, Data Science & AI
 #        level: Master
         icon: fa-solid fa-hashtag
-        keywords: "Quantum Mechanics, Quantum Computing, Quantum Information, Quantum Cryptography, Quantum Communication, Quantum Teleportation"
+        keywords: "Python, R, Stata, VBA, Javascript, HTML/CSS, Claude Code, Antigravity, Ollama"
+
+      - name: Cloud, Apps & Workflows
+        icon: fa-solid fa-hashtag
+        keywords: "Google Cloud Platform, PowerApps, MS Access, Jira, Workday, Qualtrics, Agile"
+
+      - name: Business Analytics
+        icon: fa-solid fa-hashtag
+        keywords: "PowerBI, Tableau, ArcGIS Pro, Shiny Apps"
 
     Languages:
       - name: English
@@ -196,10 +204,10 @@ cv:
       - name: Chinese (Mandarin)
         summary: "Fluent"
 
-    Interests:
-      - name:
-        icon: fa-solid fa-tag
-        keywords: "Quantum Mechanics, Quantum Computing, Quantum Information, Quantum Cryptography, Quantum Communication, Quantum Teleportation"
+#    Interests:
+#      - name:
+#        icon: fa-solid fa-tag
+#        keywords: "Quantum Mechanics, Quantum Computing, Quantum Information, Quantum Cryptography, Quantum Communication, Quantum Teleportation"
 
 #    Certificates:
 #      - name: Machine Learning
