@@ -5,8 +5,8 @@ permalink: /
 nav: false
 nav_order: 1
 subtitle: >
-  **Business Process Analyst**, Maryland Department of Budget & Management\
-  **Scholar**, [Noble Reach Foundation](https://noblereach.org/)
+  <strong>Business Process Analyst</strong>, <a href="https://dbm.maryland.gov/pages/default.aspx">Maryland Department of Budget &amp; Management</a><br>
+  <strong>Scholar</strong>, <a href="https://noblereach.org/">NobleReach Foundation</a>
 
 profile:
   align: right
@@ -32,3 +32,9 @@ social: true # includes social icons at the bottom of the page
 Experienced Data Professional with expertise across machine learning, software development, and business analytics.
 
 Tony Shen is a Business Process Analyst with the Maryland Department of Budget and Management. He holds a B.S. in Political Science from the University of Maryland and is pursuing an M.S. in Data Science at the Georgia Institute of Technology.
+
+<style>
+  .post-header .post-title {
+    font-size: 2.75rem;
+  }
+</style>

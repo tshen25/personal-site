@@ -56,6 +56,7 @@ cv:
         start_date: 2026.08
         end_date: Present
 #        summary: Teaching at Palmer Physical Laboratory (now 302 Frist Campus Center). While not a professor at Princeton, I associated with the physics professors and continued to give lectures on campus.
+        url: https://dbm.maryland.gov/pages/default.aspx
         highlights:
           - People Analytics
           - Software Development
@@ -65,12 +66,13 @@ cv:
           - Fiscal Analysis
           - Legislative Affairs
 
-      - company: Noble Reach Foundation
+      - company: NobleReach Foundation
         position: Scholar
         location: Washington, DC
         start_date: 2026.08
         end_date: Present
 #        summary: Teaching at Palmer Physical Laboratory (now 302 Frist Campus Center). While not a professor at Princeton, I associated with the physics professors and continued to give lectures on campus.
+        url: https://noblereach.org/
         highlights:
           - Human-Centered Design
           - Project Management/Change Management
@@ -82,6 +84,7 @@ cv:
         location: Los Angeles, CA
         start_date: 2025.09
         end_date: 2025.12
+        url: https://aapidata.com/
         highlights:
           - Mixed Methods Research
           - Qualitative Interview
@@ -93,6 +96,7 @@ cv:
         location: Washington, DC
         start_date: 2023.09
         end_date: 2025.09
+        url: https://www.hud.gov/
         highlights:
           - Software Development
           - Dashboarding/Reporting
@@ -108,6 +112,7 @@ cv:
         location: Los Angeles, CA
         start_date: 2023.06
         end_date: 2024.09
+        url: https://www.thecivicscenter.org/
         highlights:
           - Web Scraping/Data Collection
           - Geojson
@@ -120,13 +125,22 @@ cv:
         location: Washington, DC
         start_date: 2022.08
         end_date: 2022.06
+        url: https://www.bidenlibrary.gov/research/archived-websites
 
-#    Volunteer:
-#      - company: People's Climate March
-#        position: Lead Organizer
-#        location: Zurich, Switzerland
-#        start_date: 2014-04-01
-#        end_date: 2015-07-01
+      - company: Maryland General Assembly
+        position: Legislative Intern
+        location: Annapolis, MD
+        start_date: 2022.01
+        end_date: 2022.04
+        url: https://mgaleg.maryland.gov/mgawebsite/
+
+    Volunteer:
+      - company: Coding it Forward
+        position: Mentor
+        location: Washington, DC
+        start_date: 2025.06
+        end_date: "2025.10"
+        url: https://codingitforward.com/
 #        summary: Lead organizer for the New York City branch of the People's Climate March, the largest climate march in history.
 #        highlights:
 #          - "Awarded 'Climate Hero' award by Greenpeace for my efforts organizing the march."
@@ -186,15 +200,15 @@ cv:
     Skills:
       - name: Programming, Data Science & AI
 #        level: Master
-        icon: fa-solid fa-hashtag
+        icon: fa-solid fa-computer
         keywords: "Python, R, Stata, VBA, Javascript, HTML/CSS, Claude Code, Antigravity, Ollama"
 
       - name: Cloud, Apps & Workflows
-        icon: fa-solid fa-hashtag
+        icon: fa-solid fa-database
         keywords: "Google Cloud Platform, PowerApps, MS Access, Jira, Workday, Qualtrics, Agile"
 
       - name: Business Analytics
-        icon: fa-solid fa-hashtag
+        icon: fa-solid fa-briefcase
         keywords: "PowerBI, Tableau, ArcGIS Pro, Shiny Apps"
 
     Languages:
