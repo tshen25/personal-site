@@ -1,4 +1,14 @@
-# al-folio
+# Tony Shen's Personal Website
+
+This repository contains the source for [my personal website](https://tshen25.github.io/personal-site/), where I share my background, teaching materials, and writing.
+It is a customized copy of [al-folio](https://github.com/alshedivat/al-folio), an open-source Jekyll starter. The al-folio project information and documentation are retained below.
+
+Quick links for editing this site:
+
+- [Homepage and bio](_pages/about.md)
+- [CV information](_data/cv.yml)
+- [Teaching page](_pages/teaching.md) and [teaching materials](_teachings/)
+- [Blog posts](_posts/)
 
 <div align="center">
 

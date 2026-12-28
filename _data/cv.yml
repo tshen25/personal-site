@@ -198,18 +198,25 @@ cv:
 #        summary: The publication of the theory of general relativity made him internationally famous. He was professor of physics at the universities of Zurich (1909–1911) and Prague (1911–1912), before he returned to ETH Zurich (1912–1914).
 
     Skills:
-      - name: Programming, Data Science & AI
-#        level: Master
+      - name: Programming & Statistical Tools
         icon: fa-solid fa-computer
-        keywords: "Python, R, Stata, VBA, Javascript, HTML/CSS, Claude Code, Antigravity, Ollama"
+        keywords: "Python, R, Stata, VBA, JavaScript, HTML/CSS"
 
-      - name: Cloud, Apps & Workflows
+      - name: Data Management & Cloud
         icon: fa-solid fa-database
-        keywords: "Google Cloud Platform, PowerApps, MS Access, Jira, Workday, Qualtrics, Agile"
+        keywords: "SQL Server, MS Access, Google Cloud Platform (Cloud Run)"
 
-      - name: Business Analytics
+      - name: Analytics, Visualization & GIS
+        icon: fa-solid fa-chart-bar
+        keywords: "Power BI, Tableau, ArcGIS Pro, Shiny Apps"
+
+      - name: AI Tools & Workflows
+        icon: fa-solid fa-brain
+        keywords: "Claude Code, Google Antigravity, Ollama"
+
+      - name: Business Systems & Project Delivery
         icon: fa-solid fa-briefcase
-        keywords: "PowerBI, Tableau, ArcGIS Pro, Shiny Apps"
+        keywords: "PowerApps, Workday, Qualtrics, Jira, Agile"
 
     Languages:
       - name: English
